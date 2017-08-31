@@ -19,7 +19,7 @@ You can choose any of the above (or have your own) questions to create a present
 **One thing you should spend time researching & talking about is what is technology behind the site?** What kind of tools, languages and frameworks were used to make it work? Choose one of them and present:
 * What is it?
 * How does it work? Why / for what purpose developers should use it?
-* Give a few examples of how else it could be used
+* Give a few examples of how else it could be used <br>
 For this you can use [https://www.whatruns.com/](https://www.whatruns.com/) Google Chrome extension: add it to your browser, run on your selected site, choose one technology used to build a site and present it.
 Don't present the same technology if it was already presented in a previous class.
 
