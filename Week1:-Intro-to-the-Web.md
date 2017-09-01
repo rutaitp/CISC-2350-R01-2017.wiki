@@ -9,6 +9,7 @@
 7. Homework assignment
 
 # Homework Assignment
+* Send me an email to rutak.fordham@gmail.com, so I could share everything with you and know who you're!
 * Sign up for a [Slack channel](https://cisc-2350-r01.slack.com/join/shared_invite/MjM0MTczNjY4MDk4LTE1MDQxMzM3NTItOTRjYWZiNjAxNQ). Email me if you have trouble joining.
 * Download [Sublime text editor](https://www.sublimetext.com/)
 * Sign up for a presentation slot on [this page](https://github.com/rutaitp/CISC-2350-R01-2017/wiki/Presentation-Assignment-&-Signup) (2 volunteers needed for next Wednesday!)
