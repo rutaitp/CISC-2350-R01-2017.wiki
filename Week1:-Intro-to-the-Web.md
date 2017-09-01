@@ -14,9 +14,10 @@ Week 1 slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/
 
 # Homework Assignment
 * Send me an email to rutak.fordham@gmail.com, so I could share everything with you and know who you're!
-* Sign up for a [Slack channel](https://cisc-2350-r01.slack.com/join/shared_invite/MjM0MTczNjY4MDk4LTE1MDQxMzM3NTItOTRjYWZiNjAxNQ). Email me if you have trouble joining.
+* Sign up for a [Slack channel](https://cisc-2350-r01.slack.com/join/shared_invite/MjM0MTczNjY4MDk4LTE1MDQxMzM3NTItOTRjYWZiNjAxNQ) & write a short 2-3 sentence introduction
+about yourself in #intros channel. Email me if you have trouble joining.
 * Download [Sublime text editor](https://www.sublimetext.com/)
 * Sign up for a presentation slot on [this page](https://github.com/rutaitp/CISC-2350-R01-2017/wiki/Presentation-Assignment-&-Signup) (2 volunteers needed for next Wednesday!) - feel free to sign up for later slots as well
 * Watch: Sublime [tutorial](https://www.youtube.com/watch?v=SVkR1ZkNusI&list=PLpcSpRrAaOaqQMDlCzE_Y6IUUzaSfYocK&index=1): #1-#3 videos
-* Read: [Long Live The Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) by Tim Berners-Lee & write 2-3 sentences on your thoughts about it (whether you agree, questions you want to discuss, etc.)
+* Read: [Long Live The Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) by Tim Berners-Lee & write 2-3 sentences on your thoughts about it (whether you agree, questions you want to discuss, etc.) on #readings channel
 
