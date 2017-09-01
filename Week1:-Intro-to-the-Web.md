@@ -8,6 +8,10 @@
 6. Intro to Sublime
 7. Homework assignment
 
+Week 1 slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/tree/master/week1). When you open PDF file click "download" on the right side and you will be able to download a full PDF. See image below:
+
+![](https://farm5.staticflickr.com/4414/36565603700_65f6b401f6.jpg)
+
 # Homework Assignment
 * Send me an email to rutak.fordham@gmail.com, so I could share everything with you and know who you're!
 * Sign up for a [Slack channel](https://cisc-2350-r01.slack.com/join/shared_invite/MjM0MTczNjY4MDk4LTE1MDQxMzM3NTItOTRjYWZiNjAxNQ). Email me if you have trouble joining.
