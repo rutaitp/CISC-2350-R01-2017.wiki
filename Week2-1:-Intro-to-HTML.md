@@ -12,7 +12,7 @@
 Week2-1 slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/week2-1/week2_1.pdf).
 
 # Homework Assignment
-1. Finish Exercise
+1. Finish exercise
 2. Review the slides
 
 # In-Class Assignment Text
