@@ -14,6 +14,8 @@ Week2-1 slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017
 # Homework Assignment
 1. Finish exercise
 2. Review the slides
+3. Sign up for Monday's web review [presentations](https://github.com/rutaitp/CISC-2350-R01-2017/wiki/Presentation-Assignment-&-Signup)
+4. Finish intros and comments on Long Live Web reading on Slack
 
 # In-Class Assignment Text
 
