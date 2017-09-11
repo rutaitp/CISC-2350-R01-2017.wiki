@@ -29,4 +29,9 @@ Don't present the same technology if it was already presented in a previous clas
 
 # Website references from past presentations
 
-To be added.
+[https://www.gamespot.com/](https://www.gamespot.com/)
+[http://www.nationalgeographic.com/magazine/2016/05/yellowstone-national-parks-bears-video/](http://www.nationalgeographic.com/magazine/2016/05/yellowstone-national-parks-bears-video/)
+
+#Technology talked about
+* [D3.js](https://d3js.org/)
+* [PHP](https://www.w3schools.com/php/)
