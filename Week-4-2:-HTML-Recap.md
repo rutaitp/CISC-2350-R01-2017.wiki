@@ -29,4 +29,4 @@ Class slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/b
     * Try experimenting what else you can do (e.g. can you add additional HTML elements?)
 6. Make two screenshots: one of original page and the second one of your creative creation and upload to Github by Sunday 6pm (create new folder for this week)
 7. Post link to it on #general channel on Slack by Sunday 6pm.
-8. Office hours: today 6:45-7:45pm. Sign up here.
+8. Office hours: today 6:45-7:45pm. Sign up [here](https://calendar.google.com/calendar/selfsched?sstoken=UUFYVUZXTFJRNTlVfGRlZmF1bHR8ZTY0NjEyZjZhNzdjYmE0YTk4MDFjZGI0ZTIxMTExMWM).
