@@ -8,6 +8,8 @@
 * In-class: wireframes
 * Homework assignment
 
+Class slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/Week5-2/week5_2.pdf).
+
 # Homework Assignment
 **Due Sunday by 6pm**
 1. Create a wireframe of your project (at least one page of it), either hand drawn or done some other way that you prefer (Photoshop, etc.) It should illustrate content you’re thinking about as well as structure. Can be multiple screens. You can look for some inspiration here.
