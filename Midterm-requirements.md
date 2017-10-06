@@ -17,8 +17,9 @@ A multi-page (at least 3) website responding to one of the 3 assignment prompts 
 
 **All code must be posted to Github by Wednesday, 10/11 6pm. Once you do that, email me 2
 links:**
-* Link to project repository
+* Link to a project repository
 * Link to your Github page
+No need to upload your presentation.
 
 # IN CLASS PRESENTATION
 1. Five minute presentation to the class
