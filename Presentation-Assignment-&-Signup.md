@@ -33,8 +33,14 @@ Don't present the same technology if it was already presented in a previous clas
 [http://www.nationalgeographic.com/magazine/2016/05/yellowstone-national-parks-bears-video/](http://www.nationalgeographic.com/magazine/2016/05/yellowstone-national-parks-bears-video/)
 [http://www.beargrylls.com/](http://www.beargrylls.com/)
 [http://www.nationalgeographic.com/magazine/2016/10/europe-immigration-muslim-refugees-portraits/](http://www.nationalgeographic.com/magazine/2016/10/europe-immigration-muslim-refugees-portraits/)
+[http://interactive.unwomen.org/multimedia/timeline/womensfootprintinhistory/en/index.html](http://interactive.unwomen.org/multimedia/timeline/womensfootprintinhistory/en/index.html)
+[https://www.cnet.com](https://www.cnet.com)
+[https://tux.co/en/](https://tux.co/en/)
 
 #Technology talked about
 * [D3.js](https://d3js.org/)
 * [PHP](https://www.w3schools.com/php/)
 * [Bootstrap](https://getbootstrap.com/docs/3.3/css/)
+* [jquery](https://jquery.com/)
+* [Cloudfare](https://www.cloudflare.com/)
+* [Modernizer](https://modernizr.com/)
