@@ -8,6 +8,8 @@
 * Web review presentations
 * Homework Assignment
 
+Slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/week10_1/week10_1.pdf).
+
 # Homework assignment
 
 **By Wednesday, October 25, 6pm**
