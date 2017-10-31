@@ -36,6 +36,9 @@ Don't present the same technology if it was already presented in a previous clas
 [http://interactive.unwomen.org/multimedia/timeline/womensfootprintinhistory/en/index.html](http://interactive.unwomen.org/multimedia/timeline/womensfootprintinhistory/en/index.html)
 [https://www.cnet.com](https://www.cnet.com)
 [https://tux.co/en/](https://tux.co/en/)
+[https://www.airbnb.com/](https://www.airbnb.com/)
+[https://www.pinterest.com/](https://www.pinterest.com/)
+[https://86andahalfyears.com/](https://86andahalfyears.com/)
 
 # Technology talked about
 * [D3.js](https://d3js.org/)
@@ -44,3 +47,4 @@ Don't present the same technology if it was already presented in a previous clas
 * [jquery](https://jquery.com/)
 * [Cloudfare](https://www.cloudflare.com/)
 * [Modernizer](https://modernizr.com/)
+* [Google Analytics](https://analytics.google.com/)
