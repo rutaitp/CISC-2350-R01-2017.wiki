@@ -13,18 +13,12 @@ Slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/ma
 # Homework Assignment
 **By Wednesday, November 8, 6pm**
 1. **Review class slides**
-2. **Go through responsive design tutorials:**
+2. **Look through animation documentation:**
     * Codecademy class: [https://www.codecademy.com/learn/learn-responsive-design](https://www.codecademy.com/learn/learn-responsive-design)
-    * Bootstrap documentation:
-        * [http://getbootstrap.com/docs/4.0/getting-started/introduction/](http://getbootstrap.com/docs/4.0/getting-started/introduction/) 
-        * [http://getbootstrap.com/docs/4.0/examples/grid/](http://getbootstrap.com/docs/4.0/examples/grid/)
-        * [https://www.w3schools.com/bootstrap/](https://www.w3schools.com/bootstrap/)
-    * Bootstrap tutorial:
-        * [https://www.youtube.com/watch?v=e5VQampkqdg](https://www.youtube.com/watch?v=e5VQampkqdg)
-3. **Create your first website using responsive Bootstrap grid:**
-    1. Make sure libraries are linked properly
-    2. Do not forget to add columns to separate div under class=“row”
-    3. You can add any content (text or images), any column number, whatever you want, just make sure it makes sense
-    4. Upload your code to a new folder on Github and post two links on #general channel on Slack:
+    * [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Tips](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Tips)
+    * [https://css-tricks.com/css-animation-tricks/](https://css-tricks.com/css-animation-tricks/)
+3. **Make something cool with it!**
+    * Really it's up to you. Explore what can be done with animation and make a single HTML page displaying it.
+    * Upload your code to a new folder on Github and post two links on #general channel on Slack:
         1. Link to your project’s repository (folder)
         2. Working link to the Github page (yourusername.github.io/pathtofolder)
