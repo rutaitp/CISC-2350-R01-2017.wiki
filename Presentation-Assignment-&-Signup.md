@@ -39,6 +39,8 @@ Don't present the same technology if it was already presented in a previous clas
 [https://www.airbnb.com/](https://www.airbnb.com/)
 [https://www.pinterest.com/](https://www.pinterest.com/)
 [https://86andahalfyears.com/](https://86andahalfyears.com/)
+[https://my.pottermore.com/hogwarts](https://my.pottermore.com/hogwarts)
+[http://www.sbs.com.au/imyourman/](http://www.sbs.com.au/imyourman/)
 
 # Technology talked about
 * [D3.js](https://d3js.org/)
@@ -48,3 +50,4 @@ Don't present the same technology if it was already presented in a previous clas
 * [Cloudfare](https://www.cloudflare.com/)
 * [Modernizer](https://modernizr.com/)
 * [Google Analytics](https://analytics.google.com/)
+* [AngularJS](https://angularjs.org/)
