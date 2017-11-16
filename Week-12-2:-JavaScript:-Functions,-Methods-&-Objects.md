@@ -8,6 +8,8 @@
 * JavaScript Objects, Methods & Events
 * Homework Assignment
 
+Class slides can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/week12_2/week12_2.pdf).
+
 # Homework Assignment
 
 **By Sunday, November 19, 6pm**
