@@ -92,3 +92,5 @@ _Note:_ a lot of these websites use advanced Javascript or other advanced techni
 * Final in-class presentations
 * 5min presentations ready
 * Double class w/ guest critics
+
+Grading rubric can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/week6/grading_rubric.pdf).
