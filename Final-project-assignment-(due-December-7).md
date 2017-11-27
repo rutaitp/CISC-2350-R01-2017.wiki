@@ -31,7 +31,7 @@ _Note:_ If you did this assignment for the midterm you must meet with me to disc
 * HTML structure with CSS styling
 * CSS - use of classes and IDs, as well as pseudo classes such as :hover and :active
 * CSS Fonts, Styles and Colors
-* CSS Positioning and Layout (responsive)
+* CSS Positioning and Layout (responsive, bootstrap grid)
 * JavaScript interactivity: if…else statements, for and/or while loops, use of functions, at least one object
 * Visual Design - I want you to thoughtfully use color, iconography and type, minimal will not work for the final
 * Structure - folder structure, external stylesheets, clean code with comments
