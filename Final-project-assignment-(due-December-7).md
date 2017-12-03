@@ -104,12 +104,22 @@ Grading rubric can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017
 
 ### Presentation structure
 
-1. Introduction
-2. What is it that you made (introduce your project)
-3. Talk about your process:
-    * your content
+1. Introduction & context (roughly 30sec):
+    * Your name
+    * What is it that you made?
+    * Why this project?
+2. Tour of a website (roughly 2min):
+    * overview of different pages and elements utilized
     * visual choices - why did you choose these colors and fonts?
+    * how you want user to interact with your site?
+    * if something doesn’t work, what is it supposed to do?
+3. Code overview (roughly 1.5min):
     * explain your code - structure, html elements, css, javascript
-    * also talk about what worked and what didn’t and how you would take this project further
+    * find a specific part of code that you think is interesting , took you some time, or you’re proud of
+    * what’s the logic of the code for this portion between the HTML, CSS and JAvaScript? If there’s transitions, how does it work?
+4. Closing (roughly 30sec):
+    * what did you learn?
+    * what did you wish you did differently?
+    * how you would take this project further
 
 **Five minutes is not a long time - rehearse, rehearse, rehearse!**
