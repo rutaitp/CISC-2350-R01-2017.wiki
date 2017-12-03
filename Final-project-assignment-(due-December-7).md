@@ -94,3 +94,22 @@ _Note:_ a lot of these websites use advanced Javascript or other advanced techni
 * Double class w/ guest critics
 
 Grading rubric can be found [here](https://github.com/rutaitp/CISC-2350-R01-2017/blob/master/week6/grading_rubric.pdf).
+
+# In Class Presentation
+
+1. Thursday, December 7, 5:30-8:15pm.
+2. Five minute presentation to the class.
+3. There will be guest critics.
+4. You will be graded according to a rubric on concept, execution, visual design and effective communication.
+
+### Presentation structure
+
+1. Introduction
+2. What is it that you made (introduce your project)
+3. Talk about your process:
+    * your content
+    * visual choices - why did you choose these colors and fonts?
+    * explain your code - structure, html elements, css, javascript
+    * also talk about what worked and what didn’t and how you would take this project further
+
+**Five minutes is not a long time - rehearse, rehearse, rehearse!**
